@@ -1,6 +1,6 @@
 /node_modules
-.env
 /artifacts
 /cache
 /typechain-types
 /deployments
+config.bat
